@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Jeremy"
+            }
+        ],
+        "Description": "Draws a configurable CRT phosphor scanline overlay over Kate's editor views and optionally the entire window chrome.",
+        "Id": "katescanlineplugin",
+        "License": "LGPL-2.0-or-later",
+        "Name": "Retro Scanline Overlay",
+        "Version": "1.0.0",
+        "Website": "https://github.com/jeremyfromearth/kate-retro-scanlines-plugin"
+    }
+}
