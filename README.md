@@ -1,4 +1,12 @@
+<img width="1176" height="443" alt="image" src="https://github.com/user-attachments/assets/7b9b1883-322b-42cb-82e4-f4238ba5509c" />
+
+<img width="1169" height="541" alt="image" src="https://github.com/user-attachments/assets/b1a75118-1f03-4bc1-93e1-414b03b25092" />
+
 # kate-retro-scanlines-plugin
+
+There's nothing practical or efficient about this theme plugin. But I love it. I would never have done this without AI, because there is no earthly reason to work so hard just to make your IDE look like a retro terminal, given the other pressures of life. The rest of this is AI. It works, I'm using it, but if you have problems, ask an AI, not me. I will be happy to patch or update as needed. 
+
+# What is the what
 
 A Kate text editor plugin that renders a configurable CRT phosphor scanline overlay over the editor and optionally the full window chrome.
 
