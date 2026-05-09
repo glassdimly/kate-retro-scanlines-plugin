@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: 2026 Jeremy
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-FileCopyrightText: 2026 Jeremiah John (glassdimly)
+// SPDX-License-Identifier: LicenseRef-PoisonPill
 
 #include <KColorButton>
 #include <KConfigGroup>

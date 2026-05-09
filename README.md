@@ -93,4 +93,10 @@ Kate reads plugin enable/disable state from the **session file**, not `katerc`. 
 
 ## License
 
-LGPL-2.0-or-later — see [LICENSE](LICENSE).
+Free for individuals, nonprofits, open-source projects, and organizations with
+annual revenue under $10M — use it, fork it, ship it.
+
+If your organization exceeds that threshold, the Poison Pill License applies:
+you must treat workers and the earth with basic decency, or your rights
+terminate. See [LICENSE](LICENSE) for the full terms and the manifesto behind
+them.
