@@ -38,7 +38,7 @@ static const char *CFG_FULLWIN = "fullWindow";
 // ---------------------------------------------------------------------------
 
 struct ScanlineSettings {
-    int    alpha      = 50;
+    int    alpha      = 120;
     int    bandHeight = 2;
     int    pitch      = 4;
     QColor color      = Qt::black;
@@ -47,7 +47,7 @@ struct ScanlineSettings {
     void load()
     {
         KConfigGroup cg(KSharedConfig::openConfig(), QLatin1String(CFG_GROUP));
-        alpha      = cg.readEntry(CFG_ALPHA,   50);
+        alpha      = cg.readEntry(CFG_ALPHA,   120);
         bandHeight = cg.readEntry(CFG_HEIGHT,  2);
         pitch      = cg.readEntry(CFG_PITCH,   4);
         color      = cg.readEntry(CFG_COLOR,   QColor(Qt::black));
